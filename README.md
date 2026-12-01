@@ -1,5 +1,9 @@
 # TableKit
 
+[![Latest version on Packagist](https://img.shields.io/packagist/v/tablekit/filament-tablekit)](https://packagist.org/packages/tablekit/filament-tablekit)
+[![PHP version](https://img.shields.io/packagist/dependency-v/tablekit/filament-tablekit/php)](https://packagist.org/packages/tablekit/filament-tablekit)
+[![License: MIT](https://img.shields.io/packagist/l/tablekit/filament-tablekit)](LICENSE)
+
 Saved views and power tools for Filament tables.
 
 [![TableKit demo](https://raw.githubusercontent.com/maytham553/filament-tablekit/main/art/tablekit-demo.gif)](https://youtu.be/sZXJRwCzboU)
